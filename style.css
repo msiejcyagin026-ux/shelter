@@ -1,0 +1,50 @@
+html, body { height:100%; margin:0; font-family:Segoe UI, Roboto, Arial, sans-serif; }
+#map { height:100%; }
+
+/* Buttons & panels */
+#menuButton { position:absolute; bottom:20px; left:20px; width:55px; height:55px; border-radius:50%; background:#0078d7; color:#fff; font-size:24px; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,.3); z-index:1500; }
+#menuDrawer { position:absolute; bottom:90px; left:20px; background:#fff; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,.2); width:250px; padding:15px; z-index:1500; transform:translateY(150%); opacity:0; transition:all .3s ease; }
+#menuDrawer.show { transform:translateY(0); opacity:1; }
+#menuDrawer button, #menuDrawer select { width:100%; margin-top:10px; padding:10px; border-radius:8px; border:1px solid #ccc; font-size:14px; cursor:pointer; }
+#menuDrawer button { background:#0078d7; color:#fff; font-weight:600; }
+#menuDrawer button:hover { background:#005fa3; }
+
+#adminPanel { position:absolute; top:20px; right:20px; width:320px; background:#fff; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.25); display:none; z-index:2000; padding:20px; }
+#adminPanel input, #adminPanel button, #adminPanel select { width:100%; margin-top:10px; padding:8px; border-radius:6px; font-size:14px; }
+#adminPanel button { border:none; cursor:pointer; font-weight:600; }
+#adminLogin { background:#0078d7; color:#fff; }
+#adminLogout { background:#ff4757; color:#fff; }
+#saveShelter { background:#28a745; color:#fff; }
+#deleteShelter { background:#ffa502; color:#fff; }
+
+#nearestButton { position:absolute; bottom:20px; right:20px; width:55px; height:55px; border-radius:50%; background:#28a745; color:#fff; font-size:20px; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,.3); z-index:1500; }
+#nearestButton:hover { background:#1e7e34; }
+#cancelButton { position:absolute; bottom:90px; right:20px; width:55px; height:55px; border-radius:50%; background:#dc3545; color:#fff; font-size:22px; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,.3); z-index:1500; }
+#cancelButton:hover { background:#a71d2a; }
+#installButton { position:absolute; bottom:160px; right:20px; width:55px; height:55px; border-radius:50%; background:#0078d7; color:#fff; font-size:18px; border:none; cursor:pointer; box-shadow:0 4px 10px rgba(0,0,0,.3); z-index:1500; display:none; }
+#installButton:hover { background:#005fa3; }
+
+/* GPS Accuracy Legend */
+#gpsLegend {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255,255,255,0.9);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  font-size: 14px;
+  line-height: 1.4;
+  z-index: 1600;
+}
+#gpsLegend div { display: flex; align-items: center; margin-bottom: 4px; }
+#gpsLegend span.colorBox {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
+#gpsLegend .green { background: green; }
+#gpsLegend .orange { background: orange; }
+#gpsLegend .red { background: red; }

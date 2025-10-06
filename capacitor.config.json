@@ -1,0 +1,5 @@
+{
+  "appId": "com.example.shelterlocator",
+  "appName": "shelter-locator",
+  "webDir": "npx cap add android"
+}
